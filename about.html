@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Billy — About</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+          colors: { ink:'#0a0905', sur:'#111008', gold:'#d4b478', gilt:'#e8cfa0', cream:'#f0e8d8', muted:'#c8bba5', dim:'#7a7060' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="tailwind.css"/>
+  <style>body{background:#0a0905;color:#c8bba5;}</style>
+</head>
+<body class="overflow-x-hidden font-sans font-light leading-relaxed">
+
+  <div id="t-cursor-dot"></div><div id="t-cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 h-[70px] flex items-center px-[clamp(1.5rem,4vw,3.5rem)] gap-8 z-50 transition-all duration-500 border-b border-transparent">
+    <a href="index.html" class="font-serif font-semibold text-cream tracking-[.08em] text-[1.35rem] mr-auto hover:text-gold transition-colors duration-300">Big<span class="text-gold">.</span>Billy</a>
+    <ul class="hidden md:flex gap-8">
+      <li><a href="about.html"       class="text-[.8rem] tracking-[.12em] uppercase text-gold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-px after:bg-gold">About</a></li>
+      <li><a href="services.html"    class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Services</a></li>
+      <li><a href="collections.html" class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Collections</a></li>
+      <li><a href="resume.html"      class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Resume</a></li>
+      <li><a href="contact.html"     class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="hidden md:inline-block bg-gold text-ink text-[.78rem] font-medium tracking-[.12em] uppercase px-5 py-2 rounded-sm hover:bg-gilt hover:-translate-y-0.5 transition-all duration-300">Book a Consult</a>
+    <button id="ham" class="md:hidden flex flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Open menu">
+      <span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span>
+    </button>
+  </nav>
+
+  <!-- HERO HEADER -->
+  <header class="relative pt-[70px] min-h-[65vh] grid grid-cols-1 lg:grid-cols-2 overflow-hidden bg-sur">
+    <div class="relative overflow-hidden min-h-[50vw] lg:min-h-0">
+      <img src="images/dcl-650-CP1yX1o71qg-unsplash.jpg" alt="Big Billy in his atelier"
+           class="absolute inset-0 w-full h-full object-cover object-center brightness-75"/>
+      <div class="absolute inset-0 bg-gradient-to-r from-sur/30 to-transparent"></div>
+      <!-- Award badge -->
+      <div class="absolute bottom-10 right-0 bg-gold text-ink px-5 py-4 text-center">
+        <span class="block font-serif font-semibold text-3xl leading-none">08</span>
+        <span class="block text-[.6rem] tracking-[.14em] uppercase font-medium mt-1">Int'l Awards</span>
+      </div>
+    </div>
+    <div class="flex flex-col justify-center px-[clamp(2rem,5vw,5rem)] py-20 gap-6">
+      <p class="t-load-in flex items-center gap-3 text-[.7rem] tracking-[.24em] uppercase text-gold" style="animation-delay:.1s">
+        <span class="block w-7 h-px bg-gold"></span>About the Designer
+      </p>
+      <h1 class="font-serif font-normal text-cream leading-tight t-load-in" style="font-size:clamp(2.8rem,5vw,5rem);animation-delay:.25s">
+        Where <em class="text-gold italic">architecture</em><br/>meets desire
+      </h1>
+      <p class="t-load-in text-[.92rem] text-muted leading-loose max-w-lg" style="animation-delay:.4s">
+        Born in Ghana. Refined in New York. Celebrated worldwide. Big Billy Ansah's practice is a study in contradictions made harmonious.
+      </p>
+      <div class="t-load-in flex flex-wrap gap-3" style="animation-delay:.55s">
+        <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Ghana · Est. 2009</span>
+        <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Parsons MFA</span>
+        <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Ghana · Milan · New York</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section class="px-[clamp(2rem,6vw,6rem)] py-24 border-t border-[rgba(212,180,120,0.12)] grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <div class="t-reveal t-left flex flex-col gap-6">
+      <div class="flex items-center gap-3 text-[.65rem] tracking-[.2em] uppercase text-dim">
+        <span class="w-6 h-px bg-gold opacity-60"></span>The Origin
+      </div>
+      <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2rem,3.5vw,3rem)">
+        A Story Built on <em class="text-gold italic">Memory of Hands</em>
+      </h2>
+      <p class="text-[.92rem] text-muted leading-loose">
+        Born in Kumasi, Ghana, Big Billy Ansah grew up surrounded by the tradition of Kente weaving —
+        a visual language encoded in cloth. His grandmother's hands at the loom became his first education in structure, patience, and beauty.
+      </p>
+      <p class="text-[.92rem] text-muted leading-loose">
+        A scholarship took him to Parsons School of Design in New York, where he completed his MFA with a thesis titled
+        <em class="text-cream">"Memory of Hands — Heritage Craft in the Digital Era."</em> The work argued that the future of luxury lies not in
+        technology but in the irreplaceable human touch.
+      </p>
+      <p class="text-[.92rem] text-muted leading-loose">
+        He returned to Accra in 2009 and opened his studio on a side street in Osu — a single room, two machines, and a clarity of vision that
+        has since attracted clients from four continents and earned him eight international design awards.
+      </p>
+    </div>
+    <div class="t-reveal t-right relative">
+      <div class="aspect-[3/4] overflow-hidden">
+        <img src="images/pexels-conojeghuo-375902.jpg" alt="Big Billy working with fabrics"
+             class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"/>
+      </div>
+      <div class="absolute -bottom-6 -left-6 bg-sur border border-[rgba(212,180,120,0.2)] p-6 max-w-[220px]">
+        <p class="font-serif text-gold text-4xl font-semibold leading-none mb-2">17<sup class="text-base font-sans font-light">+</sup></p>
+        <p class="text-[.65rem] tracking-[.16em] uppercase text-dim">Years of uninterrupted creative practice</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <div class="border-t border-[rgba(212,180,120,0.12)] bg-sur grid grid-cols-2 md:grid-cols-4 divide-x divide-[rgba(212,180,120,0.1)]">
+    <div class="px-10 py-10 t-reveal" style="transition-delay:.0s">
+      <p class="font-serif text-gold text-4xl font-semibold leading-none mb-2" data-count="17">0</p>
+      <p class="text-[.65rem] tracking-[.16em] uppercase text-dim">Years of Practice</p>
+    </div>
+    <div class="px-10 py-10 t-reveal" style="transition-delay:.1s">
+      <p class="font-serif text-gold text-4xl font-semibold leading-none mb-2" data-count="8">0</p>
+      <p class="text-[.65rem] tracking-[.16em] uppercase text-dim">International Awards</p>
+    </div>
+    <div class="px-10 py-10 t-reveal" style="transition-delay:.2s">
+      <p class="font-serif text-gold text-4xl font-semibold leading-none mb-2" data-count="12">0</p>
+      <p class="text-[.65rem] tracking-[.16em] uppercase text-dim">Heritage Partners</p>
+    </div>
+    <div class="px-10 py-10 t-reveal" style="transition-delay:.3s">
+      <p class="font-serif text-gold text-4xl font-semibold leading-none mb-2" data-count="5">0</p>
+      <p class="text-[.65rem] tracking-[.16em] uppercase text-dim">Capsule Collections</p>
+    </div>
+  </div>
+
+  <!-- EXPERTISE PANELS (Technique 5) -->
+  <section class="px-[clamp(2rem,6vw,6rem)] py-24 border-t border-[rgba(212,180,120,0.12)]">
+    <div class="flex items-center gap-3 text-[.65rem] tracking-[.2em] uppercase text-dim mb-12 t-reveal">
+      <span class="w-6 h-px bg-gold opacity-60"></span>Disciplines
+    </div>
+    <div class="t-panels border border-[rgba(212,180,120,0.15)]">
+      <div class="t-panel t-reveal" style="transition-delay:.0s">
+        <img src="images/pexels-minan1398-758874.jpg" alt="Haute Couture"/>
+        <div class="absolute top-5 left-5 text-[.65rem] tracking-[.18em] text-gold z-10">01</div>
+        <div class="absolute top-5 right-5 text-gold z-10 text-base opacity-0 group-hover:opacity-100 transition-opacity">✦</div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-ink/90 to-transparent z-10">
+          <p class="font-serif text-cream text-xl font-normal whitespace-nowrap overflow-hidden text-ellipsis">Haute Couture</p>
+          <p class="text-[.82rem] text-muted leading-relaxed mt-2 opacity-0 translate-y-3 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 max-w-[36ch]">Hand-crafted, made-to-measure garments designed with meticulous attention to detail.</p>
+        </div>
+      </div>
+      <div class="t-panel t-reveal" style="transition-delay:.1s">
+        <img src="images/shoe.jpg" alt="Ready-to-Wear"/>
+        <div class="absolute top-5 left-5 text-[.65rem] tracking-[.18em] text-gold z-10">02</div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-ink/90 to-transparent z-10">
+          <p class="font-serif text-cream text-xl font-normal whitespace-nowrap overflow-hidden text-ellipsis">Ready-to-Wear</p>
+          <p class="text-[.82rem] text-muted leading-relaxed mt-2 opacity-0 translate-y-3 transition-all duration-300 max-w-[36ch]">Seasonal collections that translate runway vision into architectural, wearable silhouettes.</p>
+        </div>
+      </div>
+      <div class="t-panel t-reveal" style="transition-delay:.2s">
+        <img src="images/pexels-conojeghuo-375902.jpg" alt="Brand Consulting"/>
+        <div class="absolute top-5 left-5 text-[.65rem] tracking-[.18em] text-gold z-10">03</div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-ink/90 to-transparent z-10">
+          <p class="font-serif text-cream text-xl font-normal whitespace-nowrap overflow-hidden text-ellipsis">Brand Consulting</p>
+          <p class="text-[.82rem] text-muted leading-relaxed mt-2 opacity-0 translate-y-3 transition-all duration-300 max-w-[36ch]">Strategic design direction for emerging luxury houses seeking to define their visual language.</p>
+        </div>
+      </div>
+      <div class="t-panel t-reveal" style="transition-delay:.3s">
+        <img src="images/engin-akyurt-SpIg9HoZjPE-unsplash.jpg" alt="Textile Research"/>
+        <div class="absolute top-5 left-5 text-[.65rem] tracking-[.18em] text-gold z-10">04</div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-ink/90 to-transparent z-10">
+          <p class="font-serif text-cream text-xl font-normal whitespace-nowrap overflow-hidden text-ellipsis">Textile Research</p>
+          <p class="text-[.82rem] text-muted leading-relaxed mt-2 opacity-0 translate-y-3 transition-all duration-300 max-w-[36ch]">Sourcing and customising sustainable textiles from long-standing heritage ateliers worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="px-[clamp(2rem,6vw,6rem)] py-24 border-t border-[rgba(212,180,120,0.12)] bg-sur">
+    <div class="flex items-center gap-3 text-[.65rem] tracking-[.2em] uppercase text-dim mb-16 t-reveal">
+      <span class="w-6 h-px bg-gold opacity-60"></span>Career Timeline
+    </div>
+    <div class="flex flex-col gap-0 max-w-3xl">
+      <div class="t-reveal flex gap-8 pb-12 relative before:content-[''] before:absolute before:left-[3.1rem] before:top-6 before:bottom-0 before:w-px before:bg-[rgba(212,180,120,0.15)]" style="transition-delay:.0s">
+        <span class="shrink-0 w-24 text-[.65rem] tracking-[.14em] uppercase text-gold font-medium pt-1">2004–07</span>
+        <div class="pl-8">
+          <h3 class="font-serif text-cream text-xl font-normal mb-1">BA Textiles & Fashion</h3>
+          <p class="text-[.8rem] text-gold mb-2">KNUST, Kumasi, Ghana · First Class Honours</p>
+          <p class="text-[.85rem] text-muted leading-loose">Developed the foundations of structural garment construction and first explored the integration of traditional Kente weaving with contemporary silhouettes.</p>
+        </div>
+      </div>
+      <div class="t-reveal flex gap-8 pb-12 relative before:content-[''] before:absolute before:left-[3.1rem] before:top-6 before:bottom-0 before:w-px before:bg-[rgba(212,180,120,0.15)]" style="transition-delay:.1s">
+        <span class="shrink-0 w-24 text-[.65rem] tracking-[.14em] uppercase text-gold font-medium pt-1">2007–09</span>
+        <div class="pl-8">
+          <h3 class="font-serif text-cream text-xl font-normal mb-1">MFA Fashion Design</h3>
+          <p class="text-[.8rem] text-gold mb-2">Parsons School of Design, New York</p>
+          <p class="text-[.85rem] text-muted leading-loose">Graduate thesis: <em>"Memory of Hands."</em> Winner of the Dean's Prize for Outstanding Thesis Collection. First international recognition.</p>
+        </div>
+      </div>
+      <div class="t-reveal flex gap-8 pb-12 relative before:content-[''] before:absolute before:left-[3.1rem] before:top-6 before:bottom-0 before:w-px before:bg-[rgba(212,180,120,0.15)]" style="transition-delay:.2s">
+        <span class="shrink-0 w-24 text-[.65rem] tracking-[.14em] uppercase text-gold font-medium pt-1">2009</span>
+        <div class="pl-8">
+          <h3 class="font-serif text-cream text-xl font-normal mb-1">Big Billy Creative Space Founded</h3>
+          <p class="text-[.8rem] text-gold mb-2">Osu, Accra, Ghana</p>
+          <p class="text-[.85rem] text-muted leading-loose">Returned to Ghana and opened the original studio. First bespoke commissions came through word of mouth from Accra's cultural community.</p>
+        </div>
+      </div>
+      <div class="t-reveal flex gap-8 pb-12 relative before:content-[''] before:absolute before:left-[3.1rem] before:top-6 before:bottom-0 before:w-px before:bg-[rgba(212,180,120,0.15)]" style="transition-delay:.3s">
+        <span class="shrink-0 w-24 text-[.65rem] tracking-[.14em] uppercase text-gold font-medium pt-1">2016–21</span>
+        <div class="pl-8">
+          <h3 class="font-serif text-cream text-xl font-normal mb-1">Senior Designer, Maison Volta</h3>
+          <p class="text-[.8rem] text-gold mb-2">Milan, Italy</p>
+          <p class="text-[.85rem] text-muted leading-loose">Led womenswear at a Milanese luxury house. Introduced sustainable silk sourcing protocols reducing waste by 30% while elevating garment longevity.</p>
+        </div>
+      </div>
+      <div class="t-reveal flex gap-8" style="transition-delay:.4s">
+        <span class="shrink-0 w-24 text-[.65rem] tracking-[.14em] uppercase text-gold font-medium pt-1">2021–Now</span>
+        <div class="pl-8">
+          <h3 class="font-serif text-cream text-xl font-normal mb-1">Full Creative Direction</h3>
+          <p class="text-[.8rem] text-gold mb-2">Accra · New York · Milan</p>
+          <p class="text-[.85rem] text-muted leading-loose">Returned full-time to the studio. Launched the Dissolution capsule to international acclaim. Named Emerging Talent 2026 by the Independent Designer Showcase.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="t-reveal border-t border-[rgba(212,180,120,0.12)] px-[clamp(2rem,6vw,6rem)] py-16 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+    <div>
+      <p class="text-[.65rem] tracking-[.2em] uppercase text-dim mb-2">Continue Exploring</p>
+      <h3 class="font-serif text-cream font-normal" style="font-size:clamp(1.8rem,3vw,2.8rem)">See the <em class="text-gold">Collections</em> or view the <em class="text-gold">Resume</em></h3>
+    </div>
+    <div class="flex flex-wrap gap-4 shrink-0">
+      <a href="collections.html" class="text-[.78rem] font-medium tracking-[.14em] uppercase bg-gold text-ink px-8 py-4 rounded-sm hover:bg-gilt hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(212,180,120,.25)] transition-all duration-300">View Collections</a>
+      <a href="resume.html"      class="text-[.78rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.35)] px-8 py-4 rounded-sm hover:border-gold hover:bg-[rgba(212,180,120,0.06)] hover:-translate-y-1 transition-all duration-300">View Resume</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="flex flex-wrap items-center gap-6 px-[clamp(2rem,6vw,6rem)] py-10 border-t border-[rgba(212,180,120,0.1)]">
+    <a href="index.html" class="font-serif font-semibold text-cream text-[1.4rem] tracking-widest mr-auto hover:text-gold transition-colors duration-300">BIG<span class="text-gold">.</span>BILLY</a>
+    <nav class="flex flex-wrap gap-6">
+      <a href="about.html"       class="text-[.72rem] tracking-[.14em] uppercase text-gold">About</a>
+      <a href="services.html"    class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Services</a>
+      <a href="collections.html" class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Collections</a>
+      <a href="resume.html"      class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Resume</a>
+      <a href="contact.html"     class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Contact</a>
+    </nav>
+    <p class="text-[.68rem] tracking-[.1em] text-dim w-full sm:w-auto sm:ml-auto">© 2026 Big Billy. All rights reserved.</p>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

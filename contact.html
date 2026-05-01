@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Billy — Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+          colors: { ink:'#0a0905', sur:'#111008', gold:'#d4b478', gilt:'#e8cfa0', cream:'#f0e8d8', muted:'#c8bba5', dim:'#7a7060' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="tailwind.css"/>
+  <style>
+    body{background:#0a0905;color:#c8bba5;}
+    @keyframes btnPulse{0%{transform:scale(1)}40%{transform:scale(1.05)}100%{transform:scale(1)}}
+    .btn-pulse{animation:btnPulse .4s ease;}
+    @keyframes sentPulse{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
+    .sent-pulse{animation:sentPulse .5s ease; background:#4caf80 !important;}
+  </style>
+</head>
+<body class="overflow-x-hidden font-sans font-light leading-relaxed">
+
+  <div id="t-cursor-dot"></div><div id="t-cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 h-[70px] flex items-center px-[clamp(1.5rem,4vw,3.5rem)] gap-8 z-50 transition-all duration-500 border-b border-transparent">
+    <a href="index.html" class="font-serif font-semibold text-cream tracking-[.08em] text-[1.35rem] mr-auto hover:text-gold transition-colors duration-300">Big<span class="text-gold">.</span>Billy</a>
+    <ul class="hidden md:flex gap-8">
+      <li><a href="about.html"       class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">About</a></li>
+      <li><a href="services.html"    class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Services</a></li>
+      <li><a href="collections.html" class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Collections</a></li>
+      <li><a href="resume.html"      class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Resume</a></li>
+      <li><a href="contact.html"     class="text-[.8rem] tracking-[.12em] uppercase text-gold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-px after:bg-gold">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="hidden md:inline-block bg-gold text-ink text-[.78rem] font-medium tracking-[.12em] uppercase px-5 py-2 rounded-sm hover:bg-gilt hover:-translate-y-0.5 transition-all duration-300">Book a Consult</a>
+    <button id="ham" class="md:hidden flex flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Open menu">
+      <span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="pt-[70px] min-h-[55vh] flex flex-col justify-center px-[clamp(3rem,8vw,10rem)] py-20 relative overflow-hidden bg-sur border-b border-[rgba(212,180,120,0.12)]">
+    <div class="absolute inset-0 pointer-events-none select-none overflow-hidden">
+      <!-- Concentric circle deco -->
+      <div class="absolute top-1/2 right-[-10%] -translate-y-1/2 w-[600px] h-[600px] rounded-full border border-[rgba(212,180,120,0.05)]"></div>
+      <div class="absolute top-1/2 right-[-10%] -translate-y-1/2 w-[400px] h-[400px] rounded-full border border-[rgba(212,180,120,0.07)]"></div>
+      <div class="absolute top-1/2 right-[-10%] -translate-y-1/2 w-[200px] h-[200px] rounded-full border border-[rgba(212,180,120,0.1)]"></div>
+    </div>
+    <p class="t-load-in flex items-center gap-3 text-[.7rem] tracking-[.24em] uppercase text-gold mb-8" style="animation-delay:.1s">
+      <span class="block w-7 h-px bg-gold"></span>Get in Touch
+    </p>
+    <h1 class="font-serif font-normal text-cream leading-[1.02] mb-8 relative z-10" style="font-size:clamp(3rem,6.5vw,6.5rem)">
+      <span class="block t-load-in" style="animation-delay:.2s">Let's create</span>
+      <span class="block italic text-gold t-load-in" style="animation-delay:.35s">something</span>
+      <span class="block t-load-in" style="animation-delay:.5s">remarkable.</span>
+    </h1>
+    <p class="t-load-in text-[.92rem] text-muted leading-loose max-w-lg relative z-10" style="animation-delay:.65s">
+      Available for bespoke commissions, brand collaborations, editorial direction, and speaking engagements. Atelier visits strictly by appointment.
+    </p>
+    <div class="t-load-in flex flex-wrap gap-3 mt-6 relative z-10" style="animation-delay:.8s">
+      <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Design Studio</span>
+      <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Textile Research</span>
+      <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Bespoke Fittings</span>
+    </div>
+  </header>
+
+  <!-- MAIN CONTACT AREA -->
+  <main class="grid grid-cols-1 lg:grid-cols-2 border-t border-[rgba(212,180,120,0.12)]">
+
+    <!-- LEFT — info + form toggle -->
+    <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-10 border-r border-[rgba(212,180,120,0.1)] t-reveal t-left">
+
+      <div>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Contact Details
+        </div>
+
+        <!-- Contact rows (Technique 2 — hover) -->
+        <div class="flex flex-col">
+          <a href="mailto:studio@bigbilly.com" class="contact-row flex items-center gap-5 py-5 border-b border-[rgba(212,180,120,0.12)] hover:border-[rgba(212,180,120,0.4)] hover:translate-x-3 transition-all duration-300 group">
+            <span class="w-10 h-10 flex items-center justify-center rounded-full border border-[rgba(212,180,120,0.2)] text-gold shrink-0 group-hover:bg-gold group-hover:text-ink group-hover:border-gold transition-all duration-300">✉</span>
+            <div>
+              <p class="text-[.62rem] tracking-[.18em] uppercase text-dim mb-0.5">Email</p>
+              <p class="text-[.92rem] text-cream">studio@bigbilly.com</p>
+            </div>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="flex items-center gap-5 py-5 border-b border-[rgba(212,180,120,0.12)] hover:border-[rgba(212,180,120,0.4)] hover:translate-x-3 transition-all duration-300 group">
+            <span class="w-10 h-10 flex items-center justify-center rounded-full border border-[rgba(212,180,120,0.2)] text-gold shrink-0 group-hover:bg-gold group-hover:text-ink group-hover:border-gold transition-all duration-300">◈</span>
+            <div>
+              <p class="text-[.62rem] tracking-[.18em] uppercase text-dim mb-0.5">Instagram</p>
+              <p class="text-[.92rem] text-cream">@BigBilly.studio</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="flex items-center gap-5 py-5 border-b border-[rgba(212,180,120,0.12)] hover:border-[rgba(212,180,120,0.4)] hover:translate-x-3 transition-all duration-300 group">
+            <span class="w-10 h-10 flex items-center justify-center rounded-full border border-[rgba(212,180,120,0.2)] text-gold shrink-0 group-hover:bg-gold group-hover:text-ink group-hover:border-gold transition-all duration-300">◇</span>
+            <div>
+              <p class="text-[.62rem] tracking-[.18em] uppercase text-dim mb-0.5">LinkedIn</p>
+              <p class="text-[.92rem] text-cream">Big Billy Design</p>
+            </div>
+          </a>
+          <a href="tel:+15713859171" class="flex items-center gap-5 py-5 border-b border-[rgba(212,180,120,0.12)] hover:border-[rgba(212,180,120,0.4)] hover:translate-x-3 transition-all duration-300 group">
+            <span class="w-10 h-10 flex items-center justify-center rounded-full border border-[rgba(212,180,120,0.2)] text-gold shrink-0 group-hover:bg-gold group-hover:text-ink group-hover:border-gold transition-all duration-300">◎</span>
+            <div>
+              <p class="text-[.62rem] tracking-[.18em] uppercase text-dim mb-0.5">US Atelier</p>
+              <p class="text-[.92rem] text-cream">+1 571 385 – 9171</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- TECHNIQUE 4 — Click / Toggle: Consultation form -->
+      <div>
+        <button id="consultBtn" aria-expanded="false"
+          class="inline-flex items-center gap-3 text-[.8rem] font-medium tracking-[.14em] uppercase bg-gold text-ink px-8 py-4 rounded-sm hover:bg-gilt hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(212,180,120,.25)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 focus:ring-offset-ink">
+          Request a Consultation
+        </button>
+
+        <div id="consultForm" class="t-form-panel" aria-hidden="true">
+          <p class="text-[.78rem] text-gold tracking-[.08em] mb-4 opacity-0 -translate-y-2 transition-all duration-300 delay-300" id="formNote" style="opacity:0">✓ We'll be in touch within 48 hours.</p>
+          <div class="flex flex-col gap-3">
+            <input  type="text"   placeholder="Your full name"     class="t-input"/>
+            <input  type="email"  placeholder="Email address"      class="t-input"/>
+            <select class="t-input">
+              <option value="">Type of inquiry…</option>
+              <option>Bespoke Commission</option>
+              <option>Brand Consultation</option>
+              <option>Editorial Direction</option>
+              <option>Speaking Engagement</option>
+            </select>
+            <textarea placeholder="Tell us about your project…" rows="4" class="t-input resize-none"></textarea>
+            <button id="submitBtn" class="self-start text-[.78rem] font-medium tracking-[.14em] uppercase bg-gold text-ink px-8 py-3 rounded-sm hover:bg-gilt hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-gold">Send Request</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT — map-like location cards + testimonials -->
+    <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-10 t-reveal t-right">
+
+      <div>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Studio Locations
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="border border-[rgba(212,180,120,0.12)] p-6 rounded-sm hover:border-[rgba(212,180,120,0.4)] hover:bg-[rgba(212,180,120,0.03)] transition-all duration-300 group">
+            <p class="text-gold text-[.65rem] tracking-[.18em] uppercase mb-2 group-hover:text-gilt transition-colors">Main Atelier</p>
+            <p class="font-serif text-cream text-lg font-normal mb-1">Accra, Ghana</p>
+            <p class="text-[.82rem] text-muted">Osu · By Appointment</p>
+          </div>
+          <div class="border border-[rgba(212,180,120,0.12)] p-6 rounded-sm hover:border-[rgba(212,180,120,0.4)] hover:bg-[rgba(212,180,120,0.03)] transition-all duration-300 group">
+            <p class="text-gold text-[.65rem] tracking-[.18em] uppercase mb-2 group-hover:text-gilt transition-colors">East Coast Studio</p>
+            <p class="font-serif text-cream text-lg font-normal mb-1">New York, USA</p>
+            <p class="text-[.82rem] text-muted">Manhattan · Seasonal</p>
+          </div>
+          <div class="border border-[rgba(212,180,120,0.12)] p-6 rounded-sm hover:border-[rgba(212,180,120,0.4)] hover:bg-[rgba(212,180,120,0.03)] transition-all duration-300 group">
+            <p class="text-gold text-[.65rem] tracking-[.18em] uppercase mb-2 group-hover:text-gilt transition-colors">European Partner</p>
+            <p class="font-serif text-cream text-lg font-normal mb-1">Milan, Italy</p>
+            <p class="text-[.82rem] text-muted">By Arrangement</p>
+          </div>
+          <div class="border border-[rgba(212,180,120,0.12)] p-6 rounded-sm hover:border-[rgba(212,180,120,0.4)] hover:bg-[rgba(212,180,120,0.03)] transition-all duration-300 group">
+            <p class="text-gold text-[.65rem] tracking-[.18em] uppercase mb-2 group-hover:text-gilt transition-colors">Virtual</p>
+            <p class="font-serif text-cream text-lg font-normal mb-1">Worldwide</p>
+            <p class="text-[.82rem] text-muted">Consultations Available</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ accordion -->
+      <div>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Common Questions
+        </div>
+        <div class="divide-y divide-[rgba(212,180,120,0.1)]" id="faq">
+          <div class="acc-item py-5 cursor-pointer group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-sans text-[.9rem] text-cream font-light group-hover:text-gold transition-colors duration-300">How long does a bespoke commission take?</h3>
+              <span class="t-acc-icon text-gold text-xl leading-none shrink-0 ml-4">+</span>
+            </div>
+            <div class="t-acc-body"><p class="text-[.85rem] text-muted leading-loose pb-2">Typically 8–14 weeks from first consultation to delivery, depending on complexity. Rush timelines are occasionally possible — please enquire.</p></div>
+          </div>
+          <div class="acc-item py-5 cursor-pointer group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-sans text-[.9rem] text-cream font-light group-hover:text-gold transition-colors duration-300">Do you work with international clients?</h3>
+              <span class="t-acc-icon text-gold text-xl leading-none shrink-0 ml-4">+</span>
+            </div>
+            <div class="t-acc-body"><p class="text-[.85rem] text-muted leading-loose pb-2">Absolutely. We regularly work with clients across Europe, the Americas, and Asia. Virtual consultations are available and we ship globally.</p></div>
+          </div>
+          <div class="acc-item py-5 cursor-pointer group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-sans text-[.9rem] text-cream font-light group-hover:text-gold transition-colors duration-300">What is the starting price for couture?</h3>
+              <span class="t-acc-icon text-gold text-xl leading-none shrink-0 ml-4">+</span>
+            </div>
+            <div class="t-acc-body"><p class="text-[.85rem] text-muted leading-loose pb-2">Our couture commissions are priced individually based on material selection, complexity, and fitting requirements. Please request a consultation for a personalised estimate.</p></div>
+          </div>
+          <div class="acc-item py-5 cursor-pointer group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-sans text-[.9rem] text-cream font-light group-hover:text-gold transition-colors duration-300">Can brands commission Big Billy for consulting?</h3>
+              <span class="t-acc-icon text-gold text-xl leading-none shrink-0 ml-4">+</span>
+            </div>
+            <div class="t-acc-body"><p class="text-[.85rem] text-muted leading-loose pb-2">Yes. We accept a limited number of brand consulting engagements per year. Projects typically last 3–12 months depending on scope.</p></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="flex flex-wrap items-center gap-6 px-[clamp(2rem,6vw,6rem)] py-10 border-t border-[rgba(212,180,120,0.1)]">
+    <a href="index.html" class="font-serif font-semibold text-cream text-[1.4rem] tracking-widest mr-auto hover:text-gold transition-colors duration-300">BIG<span class="text-gold">.</span>BILLY</a>
+    <nav class="flex flex-wrap gap-6">
+      <a href="about.html"       class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">About</a>
+      <a href="services.html"    class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Services</a>
+      <a href="collections.html" class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Collections</a>
+      <a href="resume.html"      class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Resume</a>
+      <a href="contact.html"     class="text-[.72rem] tracking-[.14em] uppercase text-gold">Contact</a>
+    </nav>
+    <p class="text-[.68rem] tracking-[.1em] text-dim w-full sm:w-auto sm:ml-auto">© 2026 Big Billy. All rights reserved.</p>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script>
+    // TECHNIQUE 4 — Form toggle
+    const btn=document.getElementById('consultBtn'), form=document.getElementById('consultForm'), note=document.getElementById('formNote');
+    btn.addEventListener('click',()=>{
+      const open=form.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open);
+      form.setAttribute('aria-hidden',!open);
+      btn.classList.add('btn-pulse');
+      setTimeout(()=>btn.classList.remove('btn-pulse'),400);
+      if(open){ btn.textContent='✕ Close'; note.style.opacity='1'; note.style.transform='none'; }
+      else { btn.textContent='Request a Consultation'; note.style.opacity='0'; }
+    });
+    // Submit
+    document.getElementById('submitBtn').addEventListener('click',function(){
+      this.textContent='Sent!'; this.classList.add('sent-pulse');
+      setTimeout(()=>{this.textContent='Send Request';this.classList.remove('sent-pulse');},3000);
+    });
+    // FAQ accordion
+    document.querySelectorAll('#faq .acc-item').forEach(item=>{
+      item.addEventListener('click',()=>{
+        const body=item.querySelector('.t-acc-body'), icon=item.querySelector('.t-acc-icon'), open=body.classList.contains('open');
+        document.querySelectorAll('#faq .t-acc-body').forEach(b=>b.classList.remove('open'));
+        document.querySelectorAll('#faq .t-acc-icon').forEach(i=>i.classList.remove('open'));
+        if(!open){body.classList.add('open');icon.classList.add('open');}
+      });
+    });
+  </script>
+</body>
+</html>

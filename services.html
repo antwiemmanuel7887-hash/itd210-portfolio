@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Billy — Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+          colors: { ink:'#0a0905', sur:'#111008', gold:'#d4b478', gilt:'#e8cfa0', cream:'#f0e8d8', muted:'#c8bba5', dim:'#7a7060' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="tailwind.css"/>
+  <style>
+    body{background:#0a0905;color:#c8bba5;}
+    @keyframes t-spin{to{transform:rotate(360deg);}}.t-spin-slow{animation:t-spin 14s linear infinite;}
+  </style>
+</head>
+<body class="overflow-x-hidden font-sans font-light leading-relaxed">
+
+  <div id="t-cursor-dot"></div><div id="t-cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 h-[70px] flex items-center px-[clamp(1.5rem,4vw,3.5rem)] gap-8 z-50 transition-all duration-500 border-b border-transparent">
+    <a href="index.html" class="font-serif font-semibold text-cream tracking-[.08em] text-[1.35rem] mr-auto hover:text-gold transition-colors duration-300">Big<span class="text-gold">.</span>Billy</a>
+    <ul class="hidden md:flex gap-8">
+      <li><a href="about.html"       class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">About</a></li>
+      <li><a href="services.html"    class="text-[.8rem] tracking-[.12em] uppercase text-gold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-px after:bg-gold">Services</a></li>
+      <li><a href="collections.html" class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Collections</a></li>
+      <li><a href="resume.html"      class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Resume</a></li>
+      <li><a href="contact.html"     class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="hidden md:inline-block bg-gold text-ink text-[.78rem] font-medium tracking-[.12em] uppercase px-5 py-2 rounded-sm hover:bg-gilt hover:-translate-y-0.5 transition-all duration-300">Book a Consult</a>
+    <button id="ham" class="md:hidden flex flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Open menu">
+      <span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="pt-[70px] min-h-[60vh] flex flex-col justify-center px-[clamp(3rem,8vw,10rem)] py-20 relative overflow-hidden bg-sur">
+    <div class="absolute inset-0 pointer-events-none select-none">
+      <span class="absolute bottom-0 right-0 font-serif font-semibold text-[rgba(212,180,120,0.04)] leading-none pr-4" style="font-size:clamp(5rem,18vw,20rem)">CRAFT</span>
+      <div class="absolute top-0 left-[clamp(3rem,8vw,10rem)] bottom-0 w-px bg-gradient-to-b from-gold to-transparent opacity-20"></div>
+    </div>
+    <p class="t-load-in flex items-center gap-3 text-[.7rem] tracking-[.24em] uppercase text-gold mb-8" style="animation-delay:.1s">
+      <span class="block w-7 h-px bg-gold"></span>Studio Services
+    </p>
+    <h1 class="font-serif font-normal text-cream leading-[1.02] mb-8 relative z-10" style="font-size:clamp(3rem,6.5vw,6.5rem)">
+      <span class="block t-load-in" style="animation-delay:.2s">Every Stitch,</span>
+      <span class="block italic text-gold t-load-in" style="animation-delay:.35s">Intentional.</span>
+    </h1>
+    <p class="t-load-in text-[.92rem] text-muted leading-loose max-w-lg relative z-10" style="animation-delay:.5s">
+      Four disciplines. One unifying philosophy: the conviction that the finest things in the world are still made by human hands, with time, patience, and an unwillingness to compromise.
+    </p>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="overflow-hidden bg-ink border-y border-[rgba(212,180,120,0.1)] py-4">
+    <div class="t-marquee-track">
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Haute Couture</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Bespoke Tailoring</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Brand Consulting</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Textile Research</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Editorial Direction</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Private Fittings</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Haute Couture</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Bespoke Tailoring</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Brand Consulting</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Textile Research</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Editorial Direction</span><span class="text-gold px-3">◈</span>
+      <span class="px-10 text-[.65rem] tracking-[.22em] uppercase text-dim">Private Fittings</span><span class="text-gold px-3">◈</span>
+    </div>
+  </div>
+
+  <!-- SERVICES — alternating rows -->
+  <main>
+    <!-- 01 -->
+    <article class="border-t border-[rgba(212,180,120,0.12)] grid grid-cols-1 lg:grid-cols-2">
+      <div class="relative overflow-hidden min-h-[55vw] lg:min-h-0 t-reveal t-left">
+        <img src="images/pexels-minan1398-758874.jpg" alt="Haute Couture"
+             class="absolute inset-0 w-full h-full object-cover brightness-75 hover:brightness-90 hover:scale-105 transition-all duration-700"/>
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/50 to-transparent hidden lg:block"></div>
+      </div>
+      <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-6 t-reveal t-right">
+        <p class="t-shimmer font-serif text-[5.5rem] font-semibold leading-none select-none">01</p>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Flagship Offering
+        </div>
+        <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2rem,3vw,2.8rem)">Haute Couture<br/><em class="text-gold">Construction</em></h2>
+        <p class="text-[.9rem] text-muted leading-loose max-w-prose">Hand-crafted, made-to-measure garments built from the first consultation through the final fitting. Materials sourced from heritage mills in Ghana, Italy, and Japan.</p>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Private atelier consultation (Accra / New York)</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Full toile development & multiple fittings</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Hand-finished by master artisans</li>
+        </ul>
+        <a href="contact.html" class="self-start text-[.75rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.3)] px-6 py-3 rounded-sm hover:bg-gold hover:text-ink hover:-translate-y-1 transition-all duration-300">Enquire About Couture</a>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="border-t border-[rgba(212,180,120,0.12)] grid grid-cols-1 lg:grid-cols-2">
+      <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-6 t-reveal t-left lg:order-first order-last">
+        <p class="t-shimmer font-serif text-[5.5rem] font-semibold leading-none select-none">02</p>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Seasonal Collection
+        </div>
+        <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2rem,3vw,2.8rem)">Ready-to-Wear<br/><em class="text-gold">Capsule Design</em></h2>
+        <p class="text-[.9rem] text-muted leading-loose max-w-prose">Seasonal collections distilling the runway vision into wearable architectural silhouettes. Produced in limited runs through ethically certified partner ateliers.</p>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>2 capsule collections per year</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Limited edition — numbered pieces</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Global shipping from Accra studio</li>
+        </ul>
+        <a href="collections.html" class="self-start text-[.75rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.3)] px-6 py-3 rounded-sm hover:bg-gold hover:text-ink hover:-translate-y-1 transition-all duration-300">View Collections</a>
+      </div>
+      <div class="relative overflow-hidden min-h-[55vw] lg:min-h-0 t-reveal t-right">
+        <img src="images/shoe.jpg" alt="Ready-to-Wear"
+             class="absolute inset-0 w-full h-full object-cover brightness-75 hover:brightness-90 hover:scale-105 transition-all duration-700"/>
+        <div class="absolute inset-0 bg-gradient-to-l from-ink/50 to-transparent hidden lg:block"></div>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="border-t border-[rgba(212,180,120,0.12)] grid grid-cols-1 lg:grid-cols-2">
+      <div class="relative overflow-hidden min-h-[55vw] lg:min-h-0 t-reveal t-left">
+        <img src="images/pexels-conojeghuo-375902.jpg" alt="Brand Consulting"
+             class="absolute inset-0 w-full h-full object-cover brightness-75 hover:brightness-90 hover:scale-105 transition-all duration-700"/>
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/50 to-transparent hidden lg:block"></div>
+        <!-- Rotating badge -->
+        <div class="absolute bottom-8 right-8 w-20 h-20 flex items-center justify-center">
+          <svg class="t-spin-slow absolute inset-0 w-full h-full opacity-70" viewBox="0 0 80 80">
+            <path id="sp" d="M40,40 m-28,0 a28,28 0 1,1 56,0 a28,28 0 1,1 -56,0" fill="none"/>
+            <text font-size="7.5" fill="#d4b478" font-family="Inter,sans-serif" letter-spacing="3.5" font-weight="500">
+              <textPath href="#sp">BIG BILLY · STUDIO · ACCRA ·</textPath>
+            </text>
+          </svg>
+          <span class="text-gold text-lg">✦</span>
+        </div>
+      </div>
+      <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-6 t-reveal t-right">
+        <p class="t-shimmer font-serif text-[5.5rem] font-semibold leading-none select-none">03</p>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Strategic Advisory
+        </div>
+        <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2rem,3vw,2.8rem)">Brand &<br/><em class="text-gold">Creative Consulting</em></h2>
+        <p class="text-[.9rem] text-muted leading-loose max-w-prose">Strategic design direction for emerging luxury houses. Big Billy works with founders and creative directors to build identities that endure rather than trend.</p>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Brand DNA workshops & creative strategy</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Seasonal direction & collection architecture</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Heritage narrative & market positioning</li>
+        </ul>
+        <a href="contact.html" class="self-start text-[.75rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.3)] px-6 py-3 rounded-sm hover:bg-gold hover:text-ink hover:-translate-y-1 transition-all duration-300">Start a Conversation</a>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="border-t border-[rgba(212,180,120,0.12)] grid grid-cols-1 lg:grid-cols-2">
+      <div class="px-[clamp(2rem,5vw,5rem)] py-20 flex flex-col gap-6 t-reveal t-left lg:order-first order-last">
+        <p class="t-shimmer font-serif text-[5.5rem] font-semibold leading-none select-none">04</p>
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim">
+          <span class="w-5 h-px bg-gold opacity-60"></span>Material Innovation
+        </div>
+        <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2rem,3vw,2.8rem)">Textile Research<br/><em class="text-gold">&amp; Sourcing</em></h2>
+        <p class="text-[.9rem] text-muted leading-loose max-w-prose">Working directly with heritage mills and craft cooperatives across West Africa, Italy, and Japan. A practice built on long-term relationships with artisans, not commodity procurement.</p>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Bespoke Kente & silk development</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Sustainable mill audits & certification</li>
+          <li class="flex items-start gap-3 text-[.85rem] text-muted"><span class="text-gold mt-0.5 shrink-0">✦</span>Consultancy available for fashion houses</li>
+        </ul>
+        <a href="contact.html" class="self-start text-[.75rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.3)] px-6 py-3 rounded-sm hover:bg-gold hover:text-ink hover:-translate-y-1 transition-all duration-300">Enquire About Materials</a>
+      </div>
+      <div class="relative overflow-hidden min-h-[55vw] lg:min-h-0 t-reveal t-right">
+        <img src="images/engin-akyurt-SpIg9HoZjPE-unsplash.jpg" alt="Textile Research"
+             class="absolute inset-0 w-full h-full object-cover brightness-75 hover:brightness-90 hover:scale-105 transition-all duration-700"/>
+        <div class="absolute inset-0 bg-gradient-to-l from-ink/50 to-transparent hidden lg:block"></div>
+      </div>
+    </article>
+  </main>
+
+  <!-- PROCESS ACCORDION (Technique 4) -->
+  <section class="border-t border-[rgba(212,180,120,0.12)] px-[clamp(2rem,6vw,6rem)] py-24 bg-sur">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <div class="t-reveal t-left">
+        <div class="flex items-center gap-3 text-[.65rem] tracking-[.2em] uppercase text-dim mb-6">
+          <span class="w-6 h-px bg-gold opacity-60"></span>How It Works
+        </div>
+        <h2 class="font-serif text-cream font-normal leading-tight mb-6" style="font-size:clamp(2rem,3.5vw,3rem)">The Studio <em class="text-gold italic">Process</em></h2>
+        <p class="text-[.9rem] text-muted leading-loose">Every engagement follows a considered sequence. Precision emerges from attentiveness, patience, and a shared commitment to the work.</p>
+      </div>
+      <div class="t-reveal t-right divide-y divide-[rgba(212,180,120,0.1)]" id="accordion">
+        <div class="acc-item py-6 cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-5">
+              <span class="text-[.65rem] tracking-[.16em] text-dim">01</span>
+              <h3 class="font-serif text-cream text-lg font-normal group-hover:text-gold transition-colors duration-300">First Conversation</h3>
+            </div>
+            <span class="t-acc-icon text-gold text-2xl leading-none">+</span>
+          </div>
+          <div class="t-acc-body pl-10"><p class="text-[.88rem] text-muted leading-loose pb-2">An informal meeting — in the atelier or virtually — to understand what you need and what this garment or project must accomplish. No brief, no pressure. Just listening.</p></div>
+        </div>
+        <div class="acc-item py-6 cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-5">
+              <span class="text-[.65rem] tracking-[.16em] text-dim">02</span>
+              <h3 class="font-serif text-cream text-lg font-normal group-hover:text-gold transition-colors duration-300">Material Selection</h3>
+            </div>
+            <span class="t-acc-icon text-gold text-2xl leading-none">+</span>
+          </div>
+          <div class="t-acc-body pl-10"><p class="text-[.88rem] text-muted leading-loose pb-2">Fabrics are chosen together. We bring samples from our partner mills. You handle them, feel their weight and drape. The right material is never abstract — you will know it when you touch it.</p></div>
+        </div>
+        <div class="acc-item py-6 cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-5">
+              <span class="text-[.65rem] tracking-[.16em] text-dim">03</span>
+              <h3 class="font-serif text-cream text-lg font-normal group-hover:text-gold transition-colors duration-300">Toile &amp; Fitting</h3>
+            </div>
+            <span class="t-acc-icon text-gold text-2xl leading-none">+</span>
+          </div>
+          <div class="t-acc-body pl-10"><p class="text-[.88rem] text-muted leading-loose pb-2">A working prototype in unbleached cotton is constructed first. Adjustments happen here — before a single centimetre of your chosen fabric is cut.</p></div>
+        </div>
+        <div class="acc-item py-6 cursor-pointer group">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-5">
+              <span class="text-[.65rem] tracking-[.16em] text-dim">04</span>
+              <h3 class="font-serif text-cream text-lg font-normal group-hover:text-gold transition-colors duration-300">Construction &amp; Delivery</h3>
+            </div>
+            <span class="t-acc-icon text-gold text-2xl leading-none">+</span>
+          </div>
+          <div class="t-acc-body pl-10"><p class="text-[.88rem] text-muted leading-loose pb-2">The final garment is hand-constructed by our studio artisans. Each piece arrives with documentation of its materials, construction details, and care instructions.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="flex flex-wrap items-center gap-6 px-[clamp(2rem,6vw,6rem)] py-10 border-t border-[rgba(212,180,120,0.1)]">
+    <a href="index.html" class="font-serif font-semibold text-cream text-[1.4rem] tracking-widest mr-auto hover:text-gold transition-colors duration-300">BIG<span class="text-gold">.</span>BILLY</a>
+    <nav class="flex flex-wrap gap-6">
+      <a href="about.html"       class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">About</a>
+      <a href="services.html"    class="text-[.72rem] tracking-[.14em] uppercase text-gold">Services</a>
+      <a href="collections.html" class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Collections</a>
+      <a href="resume.html"      class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Resume</a>
+      <a href="contact.html"     class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Contact</a>
+    </nav>
+    <p class="text-[.68rem] tracking-[.1em] text-dim w-full sm:w-auto sm:ml-auto">© 2026 Big Billy. All rights reserved.</p>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script>
+    // Accordion
+    document.querySelectorAll('.acc-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const body=item.querySelector('.t-acc-body'), icon=item.querySelector('.t-acc-icon'), open=body.classList.contains('open');
+        document.querySelectorAll('.t-acc-body').forEach(b=>b.classList.remove('open'));
+        document.querySelectorAll('.t-acc-icon').forEach(i=>i.classList.remove('open'));
+        if(!open){body.classList.add('open');icon.classList.add('open');}
+      });
+    });
+  </script>
+</body>
+</html>

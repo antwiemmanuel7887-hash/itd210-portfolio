@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Billy — Resume & Skills</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+          colors: { ink:'#0a0905', sur:'#111008', gold:'#d4b478', gilt:'#e8cfa0', cream:'#f0e8d8', muted:'#c8bba5', dim:'#7a7060' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="tailwind.css"/>
+  <style>body{background:#0a0905;color:#c8bba5;}</style>
+</head>
+<body class="overflow-x-hidden font-sans font-light leading-relaxed">
+
+  <div id="t-cursor-dot"></div><div id="t-cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 h-[70px] flex items-center px-[clamp(1.5rem,4vw,3.5rem)] gap-8 z-50 transition-all duration-500 border-b border-transparent">
+    <a href="index.html" class="font-serif font-semibold text-cream tracking-[.08em] text-[1.35rem] mr-auto hover:text-gold transition-colors duration-300">Big<span class="text-gold">.</span>Billy</a>
+    <ul class="hidden md:flex gap-8">
+      <li><a href="about.html"       class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">About</a></li>
+      <li><a href="services.html"    class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Services</a></li>
+      <li><a href="collections.html" class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Collections</a></li>
+      <li><a href="resume.html"      class="text-[.8rem] tracking-[.12em] uppercase text-gold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-px after:bg-gold">Resume</a></li>
+      <li><a href="contact.html"     class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="hidden md:inline-block bg-gold text-ink text-[.78rem] font-medium tracking-[.12em] uppercase px-5 py-2 rounded-sm hover:bg-gilt hover:-translate-y-0.5 transition-all duration-300">Book a Consult</a>
+    <button id="ham" class="md:hidden flex flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Open menu">
+      <span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="pt-[70px] border-b border-[rgba(212,180,120,0.12)] bg-sur">
+    <div class="px-[clamp(2rem,6vw,6rem)] py-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
+      <div>
+        <p class="t-load-in flex items-center gap-3 text-[.7rem] tracking-[.24em] uppercase text-gold mb-6" style="animation-delay:.1s">
+          <span class="block w-7 h-px bg-gold"></span>Curriculum Vitae
+        </p>
+        <h1 class="font-serif font-normal text-cream leading-tight" style="font-size:clamp(3rem,6vw,5.5rem)">
+          <span class="block t-load-in" style="animation-delay:.2s">Resume</span>
+          <span class="block italic text-gold t-load-in" style="animation-delay:.35s">&amp; Skills</span>
+        </h1>
+      </div>
+      <div class="t-load-in flex flex-col gap-4" style="animation-delay:.5s">
+        <p class="text-[.92rem] text-muted leading-loose">Over fifteen years of creative practice — from the ateliers of Accra to the runway stages of Milan. A record defined by craft, precision, and an uncompromising eye for material truth.</p>
+        <div class="flex flex-wrap gap-3">
+          <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Ghana · Est. 2009</span>
+          <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">Parsons MFA</span>
+          <span class="text-[.65rem] tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.25)] px-4 py-2 rounded-sm">08 Int'l Awards</span>
+        </div>
+      </div>
+    </div>
+    <!-- Marquee -->
+    <div class="overflow-hidden border-t border-[rgba(212,180,120,0.1)] py-4">
+      <div class="t-marquee-track">
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Haute Couture</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Textile Research</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Brand Strategy</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Pattern Architecture</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Heritage Sourcing</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Ready-to-Wear</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Haute Couture</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Textile Research</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Brand Strategy</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Pattern Architecture</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Heritage Sourcing</span><span class="text-gold px-3">✦</span>
+        <span class="px-8 text-[.65rem] tracking-[.2em] uppercase text-dim">Ready-to-Wear</span><span class="text-gold px-3">✦</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- BODY — two col -->
+  <main class="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr]">
+
+    <!-- LEFT -->
+    <aside class="border-r border-[rgba(212,180,120,0.1)] px-[clamp(2rem,4vw,4rem)] py-20 flex flex-col gap-16">
+
+      <!-- Profile -->
+      <div class="t-reveal t-left">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-5"><span class="w-5 h-px bg-gold opacity-60"></span>Profile</div>
+        <p class="text-[.9rem] text-muted leading-loose">Fashion designer and creative director specialising in architectural tailoring, heritage textile sourcing, and luxury brand positioning. Committed to garments that honour the body as architecture.</p>
+      </div>
+
+      <!-- Education -->
+      <div class="t-reveal t-left" style="transition-delay:.1s">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6"><span class="w-5 h-px bg-gold opacity-60"></span>Education</div>
+        <div class="flex flex-col gap-8">
+          <div class="pl-5 border-l border-[rgba(212,180,120,0.2)] relative">
+            <p class="text-[.62rem] tracking-[.18em] uppercase text-gold mb-1">2007 – 2009</p>
+            <h3 class="font-serif text-cream text-lg font-normal mb-0.5">MFA Fashion Design</h3>
+            <p class="text-[.82rem] text-muted">Parsons School of Design, New York</p>
+            <p class="text-[.75rem] text-dim mt-1 italic">Thesis: Memory of Hands</p>
+          </div>
+          <div class="pl-5 border-l border-[rgba(212,180,120,0.2)]">
+            <p class="text-[.62rem] tracking-[.18em] uppercase text-gold mb-1">2004 – 2007</p>
+            <h3 class="font-serif text-cream text-lg font-normal mb-0.5">BA Textiles & Fashion</h3>
+            <p class="text-[.82rem] text-muted">KNUST, Kumasi, Ghana</p>
+            <p class="text-[.75rem] text-dim mt-1">First Class Honours · Best Collection Award</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Awards -->
+      <div class="t-reveal t-left" style="transition-delay:.2s">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6"><span class="w-5 h-px bg-gold opacity-60"></span>Awards</div>
+        <ul class="flex flex-col gap-4">
+          <li class="group flex items-start gap-3">
+            <span class="text-gold mt-0.5 opacity-60 group-hover:opacity-100 transition-opacity">✦</span>
+            <div><p class="text-[.88rem] text-cream font-medium">Emerging Talent Award 2026</p><p class="text-[.73rem] text-dim">Independent Designer Showcase</p></div>
+          </li>
+          <li class="group flex items-start gap-3">
+            <span class="text-gold mt-0.5 opacity-60 group-hover:opacity-100 transition-opacity">✦</span>
+            <div><p class="text-[.88rem] text-cream font-medium">Best Couture Collection 2024</p><p class="text-[.73rem] text-dim">Glitz Africa Fashion Week</p></div>
+          </li>
+          <li class="group flex items-start gap-3">
+            <span class="text-gold mt-0.5 opacity-60 group-hover:opacity-100 transition-opacity">✦</span>
+            <div><p class="text-[.88rem] text-cream font-medium">Heritage Craft Medal 2022</p><p class="text-[.73rem] text-dim">Textile & Structure Journal</p></div>
+          </li>
+          <li class="group flex items-start gap-3">
+            <span class="text-gold mt-0.5 opacity-60 group-hover:opacity-100 transition-opacity">✦</span>
+            <div><p class="text-[.88rem] text-cream font-medium">Rising Luxe Designer 2020</p><p class="text-[.73rem] text-dim">Modern Tailoring Review</p></div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="t-reveal t-left" style="transition-delay:.3s">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-6"><span class="w-5 h-px bg-gold opacity-60"></span>Tools</div>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">CLO 3D</span>
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">Adobe Illustrator</span>
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">Photoshop</span>
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">Procreate</span>
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">Gerber AccuMark</span>
+          <span class="text-[.75rem] text-muted border border-[rgba(212,180,120,0.15)] px-4 py-2 rounded-sm hover:border-gold hover:text-cream hover:bg-[rgba(212,180,120,0.06)] transition-all duration-300 cursor-default">Figma</span>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- RIGHT -->
+    <section class="px-[clamp(2rem,4vw,4rem)] py-20 flex flex-col gap-16">
+
+      <!-- Experience -->
+      <div class="t-reveal t-right">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-8"><span class="w-5 h-px bg-gold opacity-60"></span>Experience</div>
+        <div class="flex flex-col gap-10">
+          <div class="group pl-6 border-l border-[rgba(212,180,120,0.2)] hover:border-gold transition-colors duration-500">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 mb-3">
+              <div><h3 class="font-serif text-cream text-xl font-normal group-hover:text-gold transition-colors duration-300">Creative Director & Founder</h3><p class="text-[.82rem] text-gold">Big Billy Creative Space</p></div>
+              <span class="text-[.62rem] tracking-[.16em] uppercase text-dim">2009 – Present</span>
+            </div>
+            <p class="text-[.88rem] text-muted leading-loose">Founded and scaled an independent atelier offering bespoke couture, ready-to-wear capsule collections, and strategic brand consulting across Ghana, Italy, and the United States.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Couture</span>
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Creative Direction</span>
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Brand Identity</span>
+            </div>
+          </div>
+          <div class="group pl-6 border-l border-[rgba(212,180,120,0.2)] hover:border-gold transition-colors duration-500">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 mb-3">
+              <div><h3 class="font-serif text-cream text-xl font-normal group-hover:text-gold transition-colors duration-300">Senior Designer</h3><p class="text-[.82rem] text-gold">Maison Volta, Milan</p></div>
+              <span class="text-[.62rem] tracking-[.16em] uppercase text-dim">2016 – 2021</span>
+            </div>
+            <p class="text-[.88rem] text-muted leading-loose">Led the womenswear design team for a Milanese luxury house. Introduced sustainable silk sourcing protocols reducing material waste by 30%.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Womenswear</span>
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Sustainability</span>
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Leadership</span>
+            </div>
+          </div>
+          <div class="group pl-6 border-l border-[rgba(212,180,120,0.2)] hover:border-gold transition-colors duration-500">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-1 mb-3">
+              <div><h3 class="font-serif text-cream text-xl font-normal group-hover:text-gold transition-colors duration-300">Design Consultant</h3><p class="text-[.82rem] text-gold">Kente Heritage Foundation, Accra</p></div>
+              <span class="text-[.62rem] tracking-[.16em] uppercase text-dim">2012 – 2016</span>
+            </div>
+            <p class="text-[.88rem] text-muted leading-loose">Consulted on the modernisation of traditional Kente textile production, bridging heritage craftsmanship with contemporary fashion applications.</p>
+            <div class="flex flex-wrap gap-2 mt-3">
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Heritage Textile</span>
+              <span class="text-[.62rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1 rounded-sm">Mentorship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="t-reveal" style="transition-delay:.1s">
+        <div class="flex items-center gap-3 text-[.62rem] tracking-[.2em] uppercase text-dim mb-8"><span class="w-5 h-px bg-gold opacity-60"></span>Core Skills</div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <div class="flex flex-col gap-5">
+            <h4 class="text-[.7rem] tracking-[.18em] uppercase text-gold font-medium">Design & Craft</h4>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Haute Couture Construction</span><span class="text-gold font-medium">98%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:98%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Pattern Architecture</span><span class="text-gold font-medium">95%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:95%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Textile Sourcing</span><span class="text-gold font-medium">92%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:92%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Ready-to-Wear</span><span class="text-gold font-medium">90%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:90%"></div></div></div>
+          </div>
+          <div class="flex flex-col gap-5">
+            <h4 class="text-[.7rem] tracking-[.18em] uppercase text-gold font-medium">Business & Strategy</h4>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Collection Direction</span><span class="text-gold font-medium">96%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:96%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Client Relations</span><span class="text-gold font-medium">94%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:94%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Brand Consulting</span><span class="text-gold font-medium">88%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:88%"></div></div></div>
+            <div><div class="flex justify-between text-[.78rem] mb-2"><span class="text-cream">Sustainable Production</span><span class="text-gold font-medium">85%</span></div><div class="t-bar"><div class="t-bar-fill" style="--w:85%"></div></div></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- CTA -->
+  <div class="t-reveal border-t border-[rgba(212,180,120,0.12)] px-[clamp(2rem,6vw,6rem)] py-16 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8 bg-sur">
+    <h3 class="font-serif text-cream font-normal" style="font-size:clamp(1.8rem,3vw,2.8rem)">Ready to <em class="text-gold">collaborate?</em></h3>
+    <div class="flex flex-wrap gap-4 shrink-0">
+      <a href="contact.html" class="text-[.78rem] font-medium tracking-[.14em] uppercase bg-gold text-ink px-8 py-4 rounded-sm hover:bg-gilt hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(212,180,120,.25)] transition-all duration-300">Book a Consult</a>
+      <a href="collections.html" class="text-[.78rem] font-medium tracking-[.14em] uppercase text-gold border border-[rgba(212,180,120,0.35)] px-8 py-4 rounded-sm hover:border-gold hover:bg-[rgba(212,180,120,0.06)] hover:-translate-y-1 transition-all duration-300">View Collections</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="flex flex-wrap items-center gap-6 px-[clamp(2rem,6vw,6rem)] py-10 border-t border-[rgba(212,180,120,0.1)]">
+    <a href="index.html" class="font-serif font-semibold text-cream text-[1.4rem] tracking-widest mr-auto hover:text-gold transition-colors duration-300">BIG<span class="text-gold">.</span>BILLY</a>
+    <nav class="flex flex-wrap gap-6">
+      <a href="about.html"       class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">About</a>
+      <a href="services.html"    class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Services</a>
+      <a href="collections.html" class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Collections</a>
+      <a href="resume.html"      class="text-[.72rem] tracking-[.14em] uppercase text-gold">Resume</a>
+      <a href="contact.html"     class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Contact</a>
+    </nav>
+    <p class="text-[.68rem] tracking-[.1em] text-dim w-full sm:w-auto sm:ml-auto">© 2026 Big Billy. All rights reserved.</p>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script>
+    // Skill bars
+    document.querySelectorAll('.t-bar-fill').forEach(b => {
+      new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){b.classList.add('animate');o.disconnect();}},{threshold:.3}).observe(b);
+    });
+  </script>
+</body>
+</html>

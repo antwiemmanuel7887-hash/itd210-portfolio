@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Billy — Collections</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','system-ui','sans-serif'] },
+          colors: { ink:'#0a0905', sur:'#111008', gold:'#d4b478', gilt:'#e8cfa0', cream:'#f0e8d8', muted:'#c8bba5', dim:'#7a7060' },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="tailwind.css"/>
+  <style>body{background:#0a0905;color:#c8bba5;}</style>
+</head>
+<body class="overflow-x-hidden font-sans font-light leading-relaxed">
+
+  <div id="t-cursor-dot"></div><div id="t-cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 h-[70px] flex items-center px-[clamp(1.5rem,4vw,3.5rem)] gap-8 z-50 transition-all duration-500 border-b border-transparent">
+    <a href="index.html" class="font-serif font-semibold text-cream tracking-[.08em] text-[1.35rem] mr-auto hover:text-gold transition-colors duration-300">Big<span class="text-gold">.</span>Billy</a>
+    <ul class="hidden md:flex gap-8">
+      <li><a href="about.html"       class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">About</a></li>
+      <li><a href="services.html"    class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Services</a></li>
+      <li><a href="collections.html" class="text-[.8rem] tracking-[.12em] uppercase text-gold relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-px after:bg-gold">Collections</a></li>
+      <li><a href="resume.html"      class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Resume</a></li>
+      <li><a href="contact.html"     class="text-[.8rem] tracking-[.12em] uppercase text-muted hover:text-gold transition-colors duration-300">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="hidden md:inline-block bg-gold text-ink text-[.78rem] font-medium tracking-[.12em] uppercase px-5 py-2 rounded-sm hover:bg-gilt hover:-translate-y-0.5 transition-all duration-300">Book a Consult</a>
+    <button id="ham" class="md:hidden flex flex-col gap-[5px] bg-transparent border-none cursor-pointer p-1" aria-label="Open menu">
+      <span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span><span class="block w-6 h-px bg-cream"></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="pt-[70px] min-h-[55vh] flex flex-col justify-center px-[clamp(2rem,6vw,6rem)] py-20 relative overflow-hidden bg-sur">
+    <div class="absolute inset-0 pointer-events-none select-none">
+      <span class="absolute bottom-0 right-0 font-serif font-semibold text-[rgba(212,180,120,0.04)] leading-none pr-4" style="font-size:clamp(4rem,14vw,16rem)">PORTFOLIO</span>
+    </div>
+    <p class="t-load-in flex items-center gap-3 text-[.7rem] tracking-[.24em] uppercase text-gold mb-6" style="animation-delay:.1s">
+      <span class="block w-7 h-px bg-gold"></span>Portfolio
+    </p>
+    <h1 class="font-serif font-normal text-cream leading-tight mb-8" style="font-size:clamp(3rem,6vw,6rem)">
+      <span class="block t-load-in" style="animation-delay:.2s">Selected</span>
+      <span class="block italic text-gold t-load-in" style="animation-delay:.35s">Collections</span>
+    </h1>
+    <p class="t-load-in text-[.92rem] text-muted leading-loose max-w-lg" style="animation-delay:.5s">
+      Five signature collections — each a chapter in the Big Billy canon. From graduate debut to international acclaim, a body of work that asks fabric to bear the weight of feeling.
+    </p>
+  </header>
+
+  <!-- MAIN GRID — 3-col masonry-style -->
+  <main class="px-[clamp(2rem,6vw,6rem)] py-20 border-t border-[rgba(212,180,120,0.12)]">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1 bg-[rgba(212,180,120,0.08)]">
+
+      <!-- Card 1 — large, spans 2 rows -->
+      <div class="t-coll-card t-reveal t-left lg:row-span-2 lg:aspect-auto aspect-[3/4] bg-sur" style="transition-delay:.0s">
+        <img src="images/shedrack-salami-kjuc35QBbtM-unsplash.jpg" alt="Dissolution Collection"/>
+        <div class="t-coll-overlay">
+          <span class="block text-[.62rem] tracking-[.18em] uppercase text-gold mb-2">Spring/Summer 2025 · Graduate Showcase</span>
+          <span class="block font-serif text-cream font-normal" style="font-size:clamp(1.4rem,2.5vw,2.2rem)">Dissolution</span>
+          <p class="text-[.8rem] text-muted mt-2 leading-relaxed max-w-[36ch]">A debut collection exploring the moment a garment surrenders its structure to the body. Eleven pieces. Hand-stitched seams. Zero compromise.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="t-coll-card t-reveal bg-sur" style="transition-delay:.1s">
+        <img src="images/10f25bc8-c0dd-11ed-87ae-0210609a3fe2.jpg" alt="Meridian Collection"/>
+        <div class="t-coll-overlay">
+          <span class="block text-[.62rem] tracking-[.18em] uppercase text-gold mb-2">Fall/Winter 2024 · Studio Archive</span>
+          <span class="block font-serif text-cream font-normal" style="font-size:clamp(1.2rem,2vw,1.8rem)">Meridian</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="t-coll-card t-reveal t-right bg-sur" style="transition-delay:.2s">
+        <img src="images/models-pose-at-the-mia-vesper-presentation-during-september-news-photo-1662932957.avif" alt="Vesper Collection"/>
+        <div class="t-coll-overlay">
+          <span class="block text-[.62rem] tracking-[.18em] uppercase text-gold mb-2">Spring/Summer 2024 · Capsule Study</span>
+          <span class="block font-serif text-cream font-normal" style="font-size:clamp(1.2rem,2vw,1.8rem)">Vesper</span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="t-coll-card t-reveal t-left bg-sur" style="transition-delay:.3s">
+        <img src="images/CSBLFEXVABGFDMFN3NL7KX523A.avif" alt="Umbra Collection"/>
+        <div class="t-coll-overlay">
+          <span class="block text-[.62rem] tracking-[.18em] uppercase text-gold mb-2">Fall/Winter 2023 · Technical Series</span>
+          <span class="block font-serif text-cream font-normal" style="font-size:clamp(1.2rem,2vw,1.8rem)">Umbra</span>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="t-coll-card t-reveal t-right bg-sur" style="transition-delay:.4s">
+        <img src="images/FASHION-MEN-MILAN-PRADA-008.avif" alt="Filament Collection"/>
+        <div class="t-coll-overlay">
+          <span class="block text-[.62rem] tracking-[.18em] uppercase text-gold mb-2">Spring/Summer 2023 · Editorial Concept</span>
+          <span class="block font-serif text-cream font-normal" style="font-size:clamp(1.2rem,2vw,1.8rem)">Filament</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- COLLECTION DETAIL — Dissolution spotlight -->
+  <section class="border-t border-[rgba(212,180,120,0.12)] px-[clamp(2rem,6vw,6rem)] py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center bg-sur">
+    <div class="t-reveal t-left flex flex-col gap-6">
+      <div class="flex items-center gap-3 text-[.65rem] tracking-[.2em] uppercase text-dim">
+        <span class="w-6 h-px bg-gold opacity-60"></span>Spotlight Collection
+      </div>
+      <h2 class="font-serif text-cream font-normal leading-tight" style="font-size:clamp(2.2rem,4vw,3.5rem)">
+        Dissolution<br/><em class="text-gold italic">SS25</em>
+      </h2>
+      <p class="text-[.9rem] text-muted leading-loose">
+        The debut graduate collection that launched Big Billy onto the international stage. Eleven pieces,
+        each exploring the moment a garment surrenders its structure to the body it inhabits.
+      </p>
+      <p class="text-[.9rem] text-muted leading-loose">
+        Materials: Japanese Habutai silk, hand-woven Kente border panels, Italian merino-silk blend, deconstructed
+        cotton shirting from Accra's Makola Market. Presented at the Independent Designer Showcase, 2025.
+      </p>
+      <div class="flex flex-wrap gap-2 mt-2">
+        <span class="text-[.65rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1.5 rounded-sm">11 Pieces</span>
+        <span class="text-[.65rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1.5 rounded-sm">Habutai Silk</span>
+        <span class="text-[.65rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1.5 rounded-sm">Kente Heritage</span>
+        <span class="text-[.65rem] tracking-[.12em] uppercase text-gold border border-[rgba(212,180,120,0.2)] px-3 py-1.5 rounded-sm">Hand-stitched</span>
+      </div>
+      <a href="contact.html" class="self-start text-[.78rem] font-medium tracking-[.14em] uppercase bg-gold text-ink px-8 py-4 rounded-sm hover:bg-gilt hover:-translate-y-1 transition-all duration-300 mt-2">Commission a Piece</a>
+    </div>
+    <div class="t-reveal t-right grid grid-cols-2 gap-3">
+      <div class="aspect-[3/4] overflow-hidden">
+        <img src="images/shedrack-salami-kjuc35QBbtM-unsplash.jpg" alt="Dissolution detail"
+             class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+      </div>
+      <div class="aspect-[3/4] overflow-hidden mt-8">
+        <img src="images/dcl-650-CP1yX1o71qg-unsplash.jpg" alt="Dissolution atelier"
+             class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <div class="relative flex items-center justify-center py-20 px-[clamp(2rem,8vw,10rem)] border-t border-[rgba(212,180,120,0.12)] overflow-hidden">
+    <span class="absolute text-[clamp(5rem,14vw,16rem)] font-serif text-[rgba(212,180,120,0.04)] left-4 top-0 leading-none select-none">"</span>
+    <blockquote class="t-reveal t-scale font-serif italic text-cream text-center leading-snug max-w-3xl" style="font-size:clamp(1.2rem,2.5vw,2rem)">
+      A collection is not a product line. It is a question asked in fabric —<br/>
+      and the fitting room is where the client writes her answer.
+      <footer class="mt-8 not-italic flex items-center justify-center gap-4 text-[.7rem] font-sans tracking-[.2em] uppercase text-gold">
+        <span class="block w-8 h-px bg-gold"></span>Big Billy<span class="block w-8 h-px bg-gold"></span>
+      </footer>
+    </blockquote>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="flex flex-wrap items-center gap-6 px-[clamp(2rem,6vw,6rem)] py-10 border-t border-[rgba(212,180,120,0.1)]">
+    <a href="index.html" class="font-serif font-semibold text-cream text-[1.4rem] tracking-widest mr-auto hover:text-gold transition-colors duration-300">BIG<span class="text-gold">.</span>BILLY</a>
+    <nav class="flex flex-wrap gap-6">
+      <a href="about.html"       class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">About</a>
+      <a href="services.html"    class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Services</a>
+      <a href="collections.html" class="text-[.72rem] tracking-[.14em] uppercase text-gold">Collections</a>
+      <a href="resume.html"      class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Resume</a>
+      <a href="contact.html"     class="text-[.72rem] tracking-[.14em] uppercase text-dim hover:text-cream transition-colors">Contact</a>
+    </nav>
+    <p class="text-[.68rem] tracking-[.1em] text-dim w-full sm:w-auto sm:ml-auto">© 2026 Big Billy. All rights reserved.</p>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>
